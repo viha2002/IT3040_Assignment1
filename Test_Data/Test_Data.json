@@ -1,0 +1,177 @@
+[
+  {
+    "TC ID":"Pos_Fun_0001",
+    "Input":"api paasal yanavaa.",
+    "Expected output":"අපි පාසල් යනවා?"
+  },
+  {
+    "TC ID":"Pos_Fun_0002",
+    "Input":"mama gedhara yanavaa, hebai mata udhavvak karanna puLuvandha kiyala oyaaṭa kiyanna.",
+    "Expected output":"මම ගෙදර යනවා, හැබැයි මට උදව්වක් කරන්න පුළුවන්ද කියලා ඔයාට කියන්න"
+  },
+  {
+    "TC ID":"Pos_Fun_0003",
+    "Input":"mama office yanna kalin Zoom meeting ekak thiyenavaa, eyaata link eka email ekak vidhihata evanna puLuvandha?",
+    "Expected output":"මම office යන්න කලින් Zoom meeting එකක් තියෙනවා, එයට link එක email එකක් විදිහට එවන්න පුළුවන්ද?"
+  },
+  {
+    "TC ID":"Pos_Fun_0004",
+    "Input":"api heta ennee naehae",
+    "Expected output":"අපි හෙට එන්නේ නැහැ."
+  },
+  {
+    "TC ID":"Pos_Fun_0005",
+    "Input":"kohomadha oyaata?",
+    "Expected output":"කොහොමද ඔයාට?"
+  },
+  {
+    "TC ID":"Pos_Fun_0006",
+    "Input":"samaavenna,eeka athvaeradhiimak.",
+    "Expected output":"සමාවෙන්න, ඒක අත්වැරදිමක්."
+  },
+  {
+    "TC ID":"Pos_Fun_0007",
+    "Input":"mama WiFi ekak connect karanna oonee, eyata password eka denna.",
+    "Expected output":"මම WiFi එකක් connect කරන්න ඕනේ, එයට password එක දෙන්න."
+  },
+  {
+    "TC ID":"Pos_Fun_0008",
+    "Input":"karuNaakaralaa mata email ekak evanna saha WhatsApp msg ekakuth dapan, mama office yanna kalin check karanna oonee.",
+    "Expected output":"කරුණාකරලා මට email එකක් එවන්න සහ WhatsApp msg එකක්ත් දාපන්, මම office යන්න කලින් check කරන්න ඕනේ."
+  },
+  {
+    "TC ID":"Pos_Fun_0009",
+    "Input":"mata paan kanna oonee.",
+    "Expected output":"මට පාන් කන්න ඕනේ."
+  },
+  {
+    "TC ID":"Pos_Fun_0010",
+    "Input":"oyaalaa enavadha?",
+    "Expected output":"ඔයාලා එනවද?"
+  },
+  {
+    "TC ID":"Pos_Fun_0011",
+    "Input":"mama gedhara innee.",
+    "Expected output":"මම ගෙදර ඉන්නේ."
+  },
+  {
+    "TC ID":"Pos_Fun_0012",
+    "Input":"api paasal yanavaa namuth mama dhannee nae kohomada exam eka karanna kiyala.",
+    "Expected output":"අපි පාසල් යනවා නමුත් මම දන්නේ නැහැ කොහොමද exam එක කරන්න කියලා."
+  },
+  {
+    "TC ID":"Pos_Fun_0013",
+    "Input":"oyaa enavaanam api iiLaGa sathiyee paasal yamu, namuth vaessa unoth api gedhara inna epaeyi.",
+    "Expected output":"ඔයා එනවනම් අපි ඉලඟ සතියේ පාසල් යමු, නමුත් වැස්ස උනොත් අපි ගෙදර ඉන්න එපායි."
+  },
+  {
+    "TC ID":"Pos_Fun_0014",
+    "Input":"\tmata bath oonee!",
+    "Expected output":"මට බත් ඕනේ!"
+  },
+  {
+    "TC ID":"Pos_Fun_0015",
+    "Input":"SMS ekak evanna.",
+    "Expected output":"SMS එකක් එවන්න."
+  },
+  {
+    "TC ID":"Pos_Fun_0016",
+    "Input":"\tapi trip eka Kandy valata yamudha.",
+    "Expected output":"අපි trip එක කෑන්ඩි වලට යමුද?"
+  },
+  {
+    "TC ID":"Pos_Fun_0017",
+    "Input":"LinkedIn ekata login venna.",
+    "Expected output":"LinkedIn එකට login වෙන්න."
+  },
+  {
+    "TC ID":"Pos_Fun_0018",
+    "Input":"\tgihin enna.",
+    "Expected output":"ගිහින් එන්න."
+  },
+  {
+    "TC ID":"Pos_Fun_0019",
+    "Input":"mata kiyanna.",
+    "Expected output":"මට කියන්න."
+  },
+  {
+    "TC ID":"Pos_Fun_0020",
+    "Input":"\tmama office yanna kalin LinkedIn ekata login venna oonee saha mata Email ekakuth denna.",
+    "Expected output":"මම office යන්න කලින් LinkedIn එකට login වෙන්න ඕනේ සහ මට Email එකක්ත් දෙන්න."
+  },
+  {
+    "TC ID":"Pos_Fun_0021",
+    "Input":"mama Kandy valata yanna hadhannee namuth traffic thiyenoth api late venava kiyala hithan inne.",
+    "Expected output":"මම කෑන්ඩි වලට යන්න හදන්නේ නමුත් traffic තියෙනොත් අපි late වෙනවා කියලා හිතන් ඉන්නේ"
+  },
+  {
+    "TC ID":"Pos_Fun_0022",
+    "Input":"\ttika tika",
+    "Expected output":"ටික ටික"
+  },
+  {
+    "TC ID":"Pos_Fun_0023",
+    "Input":"\tehema karapan.",
+    "Expected output":"එහෙම කරපන්."
+  },
+  {
+    "TC ID":"Pos_Fun_0024",
+    "Input":"\tpuLuvannam mata eeka evanna.",
+    "Expected output":"පුළුවන්නම් මට ඒක එවන්න."
+  },
+  {
+    "TC ID":"Neg_Fun_0001",
+    "Input":"matapaankannaoonee",
+    "Expected output":"මට පාන් කන්න ඕනේ"
+  },
+  {
+    "TC ID":"Neg_Fun_0002",
+    "Input":"adoo vaedak baaragaththaanam eeka karapanko",
+    "Expected output":"අඩෝ වැඩක් බාරගත්තනම් ඒක කරපන්කෝ."
+  },
+  {
+    "TC ID":"Neg_Fun_0003",
+    "Input":"PIN denna..",
+    "Expected output":"PIN දෙන්න."
+  },
+  {
+    "TC ID":"Neg_Fun_0004",
+    "Input":"ela machan! mama office yanna kalin WhatsApp msg ekak dapan, supiri!!.",
+    "Expected output":"එල මචන්! මම office යන්න කලින් WhatsApp msg එකක් දාපන්, සුපිරි!!"
+  },
+  {
+    "TC ID":"Neg_Fun_0005",
+    "Input":"mama gedhara yanavaa.\\noyaa enavadha maath ekka yanna?\\napi passee kathaa karamu.",
+    "Expected output":"මම ගෙදර යනවා. ඔයා එනවද මත් එක්ක යන්න? අපි පස්සේ කතා කරමු."
+  },
+  {
+    "TC ID":"Neg_Fun_0006",
+    "Input":"Documents tika attach karalaa mata email ekak evanna, WhatsApp link ekauth dapan.",
+    "Expected output":"Documents ටික attach කරලා මට email එකක් එවන්න, WhatsApp link එකත් දාපන්."
+  },
+  {
+    "TC ID":"Neg_Fun_0007",
+    "Input":"mama gedhra yanavaa.",
+    "Expected output":"මම ගෙදර යනවා."
+  },
+  {
+    "TC ID":"Neg_Fun_0008",
+    "Input":"mamagedharayanavaa saha matapaankannaoonee namuth api passee kathaa karamu.",
+    "Expected output":"මම ගෙදර යනවා සහ මට පාන් කන්න ඕනේ නමුත් අපි පස්සේ කතා කරමු."
+  },
+  {
+    "TC ID":"Neg_Fun_0009",
+    "Input":"mata bath oonee??",
+    "Expected output":"මට බත් ඕනේ??"
+  },
+  {
+    "TC ID":"Neg_Fun_0010",
+    "Input":"ASAP denna",
+    "Expected output":"\tASAP දෙන්න"
+  },
+  {
+    "TC ID":"Pos_UI_0001",
+    "Input":"\tmama laga kadekata yanawa",
+    "Expected output":"Sinhala output should update automatically while typing and display: මම ලග කඩේකට යනවා"
+  }
+]
